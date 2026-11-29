@@ -1,17 +1,6 @@
 {
-  "updatedAt": "2026-11-28T23:11:03.939546+00:00",
+  "updatedAt": "2026-11-29T03:51:35.192544+00:00",
   "source": "Ville de Marseille + Mairies de secteur + MyProvence",
-  "events": [
-    {
-      "title": "0 Nos belles adresses Visite commentée \"Marseille, porte du monde ?\" - COMPLET 2026-11-28 28 novembre 2026 Marseille Visites guidées 1",
-      "date": "2026-11-28",
-      "place": "",
-      "category": "Événement",
-      "priority": "info",
-      "url": "https://www.myprovence.fr/agenda/visites-guidees/marseille/visite-commentee-marseille-porte-du-monde-complet",
-      "source": "MyProvence – Agenda Marseille",
-      "id": "evt-5442800673953488673"
-    }
-  ],
+  "events": [],
   "errors": []
 }
