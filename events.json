@@ -1,27 +1,6 @@
 {
-  "updatedAt": "2026-12-03T18:57:27.978736+00:00",
+  "updatedAt": "2026-12-04T09:51:45.611276+00:00",
   "source": "Ville de Marseille + Mairies de secteur + MyProvence",
-  "events": [
-    {
-      "title": "0 Nos belles adresses Visite thématique : \"La grande peste de 1720\" - ANNULÉE 2026-12-02 3 octobre 2026 au 5 décembre 2026 Marseille Visites guidées 1",
-      "date": "2026-12-02",
-      "place": "",
-      "category": "Événement",
-      "priority": "info",
-      "url": "https://www.myprovence.fr/agenda/visites-guidees/marseille/visite-thematique-la-grande-peste-de-1720-annulee",
-      "source": "MyProvence – Agenda Marseille",
-      "id": "evt-8158445346962354791"
-    },
-    {
-      "title": "0 Nos belles adresses Visite éveil \"Les sens en Provence\" - ANNULÉE 2026-12-02 3 octobre 2026 au 5 décembre 2026 Marseille Visites guidées 1",
-      "date": "2026-12-02",
-      "place": "",
-      "category": "Événement",
-      "priority": "info",
-      "url": "https://www.myprovence.fr/agenda/visites-guidees/marseille/visite-eveil-les-sens-en-provence-annulee",
-      "source": "MyProvence – Agenda Marseille",
-      "id": "evt-200293132971479915"
-    }
-  ],
+  "events": [],
   "errors": []
 }
