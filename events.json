@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-05T01:28:31.953749+00:00",
+  "updatedAt": "2026-12-05T09:36:38.499685+00:00",
   "source": "Ville de Marseille + Mairies de secteur + MyProvence",
-  "events": [],
+  "events": [
+    {
+      "title": "0 Nos belles adresses Balade urbaine \"Marseille pendant la Seconde Guerre mondiale\" - ANNULÉE 2026-12-05 5 décembre 2026 Marseille Visites guidées 1",
+      "date": "2026-12-05",
+      "place": "",
+      "category": "Événement",
+      "priority": "info",
+      "url": "https://www.myprovence.fr/agenda/visites-guidees/marseille/balade-urbaine-marseille-pendant-la-seconde-guerre-mondiale",
+      "source": "MyProvence – Agenda Marseille",
+      "id": "evt-1764194356366182246"
+    }
+  ],
   "errors": []
 }
