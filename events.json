@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:36:38.499685+00:00",
+  "updatedAt": "2026-12-05T18:32:59.705327+00:00",
   "source": "Ville de Marseille + Mairies de secteur + MyProvence",
   "events": [
     {
@@ -10,7 +10,7 @@
       "priority": "info",
       "url": "https://www.myprovence.fr/agenda/visites-guidees/marseille/balade-urbaine-marseille-pendant-la-seconde-guerre-mondiale",
       "source": "MyProvence – Agenda Marseille",
-      "id": "evt-1764194356366182246"
+      "id": "evt-2208073255008016640"
     }
   ],
   "errors": []
