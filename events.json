@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:59:15.960191+00:00",
+  "updatedAt": "2026-12-12T03:59:53.198634+00:00",
   "source": "Ville de Marseille + Mairies de secteur + MyProvence",
   "events": [
     {
@@ -10,7 +10,7 @@
       "priority": "info",
       "url": "https://www.myprovence.fr/agenda/visites-guidees/marseille/visite-commentee-thematique-livres-dartistes",
       "source": "MyProvence – Agenda Marseille",
-      "id": "evt-7949907028447698639"
+      "id": "evt-3648047435493805244"
     }
   ],
   "errors": []
