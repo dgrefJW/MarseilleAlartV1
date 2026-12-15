@@ -1,6 +1,37 @@
 {
-  "updatedAt": "2026-12-14T12:37:57.231307+00:00",
+  "updatedAt": "2026-12-15T10:27:47.116493+00:00",
   "source": "Ville de Marseille + Mairies de secteur + MyProvence",
-  "events": [],
+  "events": [
+    {
+      "title": "0 Nos belles adresses Florens - Sumian Quartet 2026-12-15 19 décembre 2026 Marseille Concert 1",
+      "date": "2026-12-15",
+      "place": "",
+      "category": "Concert",
+      "priority": "important",
+      "url": "https://www.myprovence.fr/agenda/concert/marseille/florens-sumian-quartet",
+      "source": "MyProvence – Agenda Marseille",
+      "id": "evt-8449382624724584546"
+    },
+    {
+      "title": "0 Nos belles adresses Modulation 5 \"Tomber sans bruit\" 2026-12-15 15 décembre 2026 Marseille Concert 1",
+      "date": "2026-12-15",
+      "place": "",
+      "category": "Concert",
+      "priority": "important",
+      "url": "https://www.myprovence.fr/agenda/concert/marseille/modulation-5-tomber-sans-bruit",
+      "source": "MyProvence – Agenda Marseille",
+      "id": "evt-7261857006819958548"
+    },
+    {
+      "title": "1 Nos belles adresses Biennale des Imaginaires Numériques 2026-12-15 24 octobre 2026 au 17 janvier 2027 Marseille Festival 5",
+      "date": "2026-12-15",
+      "place": "",
+      "category": "Festival",
+      "priority": "important",
+      "url": "https://www.myprovence.fr/agenda/festival/marseille/biennale-des-imaginaires-numeriques",
+      "source": "MyProvence – Agenda Marseille",
+      "id": "evt-7871674472704430276"
+    }
+  ],
   "errors": []
 }
