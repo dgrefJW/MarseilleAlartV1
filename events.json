@@ -1,17 +1,7 @@
 {
-  "updatedAt": "2026-12-16T04:49:33.456815+00:00",
+  "updatedAt": "2026-12-16T15:43:54.322994+00:00",
   "source": "Ville de Marseille + Mairies de secteur + MyProvence",
   "events": [
-    {
-      "title": "0 Nos belles adresses Florens - Sumian Quartet 2026-12-15 19 décembre 2026 Marseille Concert 1",
-      "date": "2026-12-15",
-      "place": "",
-      "category": "Concert",
-      "priority": "important",
-      "url": "https://www.myprovence.fr/agenda/concert/marseille/florens-sumian-quartet",
-      "source": "MyProvence – Agenda Marseille",
-      "id": "evt-808636146342381456"
-    },
     {
       "title": "0 Nos belles adresses Modulation 5 \"Tomber sans bruit\" 2026-12-15 15 décembre 2026 Marseille Concert 1",
       "date": "2026-12-15",
@@ -20,7 +10,7 @@
       "priority": "important",
       "url": "https://www.myprovence.fr/agenda/concert/marseille/modulation-5-tomber-sans-bruit",
       "source": "MyProvence – Agenda Marseille",
-      "id": "evt-7589882251386995397"
+      "id": "evt-7604104284669394348"
     },
     {
       "title": "1 Nos belles adresses Biennale des Imaginaires Numériques 2026-12-15 24 octobre 2026 au 17 janvier 2027 Marseille Festival 5",
@@ -30,7 +20,57 @@
       "priority": "important",
       "url": "https://www.myprovence.fr/agenda/festival/marseille/biennale-des-imaginaires-numeriques",
       "source": "MyProvence – Agenda Marseille",
-      "id": "evt-5612687690598598262"
+      "id": "evt-8695507128196707619"
+    },
+    {
+      "title": "0 Nos belles adresses Safaris racontés en famille au Muséum 2026-12-16 4 décembre 2026 au 18 décembre 2026 Marseille Visites guidées 1",
+      "date": "2026-12-16",
+      "place": "",
+      "category": "Événement",
+      "priority": "info",
+      "url": "https://www.myprovence.fr/agenda/spectacle/marseille/safaris-racontes-en-famille-au-museum",
+      "source": "MyProvence – Agenda Marseille",
+      "id": "evt-2194930232451425039"
+    },
+    {
+      "title": "0 Nos belles adresses Visite éveil \"Gaio, le perroquet haut en couleurs\" 2026-12-16 17 octobre 2026 au 19 décembre 2026 Marseille Visites guidées 1",
+      "date": "2026-12-16",
+      "place": "",
+      "category": "Événement",
+      "priority": "info",
+      "url": "https://www.myprovence.fr/agenda/visites-guidees/marseille/visite-eveil-gaio-le-perroquet-haut-en-couleurs",
+      "source": "MyProvence – Agenda Marseille",
+      "id": "evt-1538878507956900029"
+    },
+    {
+      "title": "1 Nos belles adresses Exposition “NOUS, Sorcière & Sauvage” 2026-12-16 16 septembre 2026 au 13 mars 2027 Marseille Exposition 5",
+      "date": "2026-12-16",
+      "place": "",
+      "category": "Exposition",
+      "priority": "info",
+      "url": "https://www.myprovence.fr/agenda/exposition/marseille/exposition-nous-sorciere-sauvage",
+      "source": "MyProvence – Agenda Marseille",
+      "id": "evt-6615806161531429111"
+    },
+    {
+      "title": "Comment filtrer l’agenda de Marseille pour préparer un week-end culturel ?",
+      "date": "2026-12-16",
+      "place": "",
+      "category": "Sport",
+      "priority": "important",
+      "url": "https://www.myprovence.fr/agenda/evenements-manifestations/marseille#main-content",
+      "source": "MyProvence – Agenda Marseille",
+      "id": "evt-2617043227967768034"
+    },
+    {
+      "title": "Page suivante ›",
+      "date": "2026-12-16",
+      "place": "",
+      "category": "Concert",
+      "priority": "important",
+      "url": "https://www.myprovence.fr/agenda/evenements-manifestations/marseille?pg=2",
+      "source": "MyProvence – Agenda Marseille",
+      "id": "evt-583890622009122205"
     }
   ],
   "errors": []
