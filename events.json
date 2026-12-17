@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:12:26.090640+00:00",
+  "updatedAt": "2026-12-17T15:56:16.192075+00:00",
   "source": "Ville de Marseille + Mairies de secteur + MyProvence",
   "events": [
     {
@@ -10,7 +10,7 @@
       "priority": "info",
       "url": "https://www.myprovence.fr/agenda/spectacle/marseille/safaris-racontes-en-famille-au-museum",
       "source": "MyProvence – Agenda Marseille",
-      "id": "evt-712617883843543337"
+      "id": "evt-6641566146938031623"
     },
     {
       "title": "0 Nos belles adresses Visite éveil \"Gaio, le perroquet haut en couleurs\" 2026-12-16 17 octobre 2026 au 19 décembre 2026 Marseille Visites guidées 1",
@@ -20,7 +20,7 @@
       "priority": "info",
       "url": "https://www.myprovence.fr/agenda/visites-guidees/marseille/visite-eveil-gaio-le-perroquet-haut-en-couleurs",
       "source": "MyProvence – Agenda Marseille",
-      "id": "evt-3343864374003091505"
+      "id": "evt-3779482415677507739"
     },
     {
       "title": "1 Nos belles adresses Exposition “NOUS, Sorcière & Sauvage” 2026-12-16 16 septembre 2026 au 13 mars 2027 Marseille Exposition 5",
@@ -30,7 +30,7 @@
       "priority": "info",
       "url": "https://www.myprovence.fr/agenda/exposition/marseille/exposition-nous-sorciere-sauvage",
       "source": "MyProvence – Agenda Marseille",
-      "id": "evt-1670994071764852358"
+      "id": "evt-6374818385113503041"
     },
     {
       "title": "Comment filtrer l’agenda de Marseille pour préparer un week-end culturel ?",
@@ -40,7 +40,7 @@
       "priority": "important",
       "url": "https://www.myprovence.fr/agenda/evenements-manifestations/marseille#main-content",
       "source": "MyProvence – Agenda Marseille",
-      "id": "evt-6410850361779217460"
+      "id": "evt-1374228757033100010"
     },
     {
       "title": "Page suivante ›",
@@ -50,7 +50,7 @@
       "priority": "important",
       "url": "https://www.myprovence.fr/agenda/evenements-manifestations/marseille?pg=2",
       "source": "MyProvence – Agenda Marseille",
-      "id": "evt-4698044338343353357"
+      "id": "evt-2351521100968731528"
     },
     {
       "title": "0 Nos belles adresses Patio Massilia Comedy Club 2026-12-17 18 décembre 2026 Marseille Spectacle 1",
@@ -60,7 +60,7 @@
       "priority": "info",
       "url": "https://www.myprovence.fr/agenda/spectacle/marseille/patio-massilia-comedy-club",
       "source": "MyProvence – Agenda Marseille",
-      "id": "evt-6351201079867688841"
+      "id": "evt-3163633253466480864"
     }
   ],
   "errors": []
