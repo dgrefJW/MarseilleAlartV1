@@ -1,6 +1,8 @@
 {
-  "updatedAt": "2026-12-19T11:17:44.245469+00:00",
+  "updatedAt": "2026-12-19T15:58:31.629931+00:00",
   "source": "Ville de Marseille + Mairies de secteur + MyProvence",
   "events": [],
-  "errors": []
+  "errors": [
+    "MyProvence – Agenda Marseille: HTTPError: HTTP Error 503: Service Unavailable"
+  ]
 }
