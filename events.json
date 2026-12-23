@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T23:37:35.568763+00:00",
+  "updatedAt": "2026-12-23T04:16:04.796303+00:00",
   "source": "Ville de Marseille + Mairies de secteur + MyProvence",
-  "events": [],
+  "events": [
+    {
+      "title": "0 Nos belles adresses Match de hockey : Marseille vs Grenoble 2026-12-22 22 décembre 2026 Marseille Sport 1",
+      "date": "2026-12-22",
+      "place": "",
+      "category": "Sport",
+      "priority": "important",
+      "url": "https://www.myprovence.fr/agenda/sport/marseille/match-de-hockey-marseille-vs-grenoble",
+      "source": "MyProvence – Agenda Marseille",
+      "id": "evt-9044518437949909700"
+    }
+  ],
   "errors": []
 }
