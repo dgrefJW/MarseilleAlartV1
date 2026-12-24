@@ -1,6 +1,37 @@
 {
-  "updatedAt": "2026-12-24T03:33:01.910424+00:00",
+  "updatedAt": "2026-12-24T11:05:48.156224+00:00",
   "source": "Ville de Marseille + Mairies de secteur + MyProvence",
-  "events": [],
+  "events": [
+    {
+      "title": "1 Nos belles adresses Exposition “NOUS, Sorcière & Sauvage” 2026-12-24 16 septembre 2026 au 13 mars 2027 Marseille Exposition 5",
+      "date": "2026-12-24",
+      "place": "",
+      "category": "Exposition",
+      "priority": "info",
+      "url": "https://www.myprovence.fr/agenda/exposition/marseille/exposition-nous-sorciere-sauvage",
+      "source": "MyProvence – Agenda Marseille",
+      "id": "evt-2586480593611012064"
+    },
+    {
+      "title": "Comment filtrer l’agenda de Marseille pour préparer un week-end culturel ?",
+      "date": "2026-12-24",
+      "place": "",
+      "category": "Sport",
+      "priority": "important",
+      "url": "https://www.myprovence.fr/agenda/evenements-manifestations/marseille#main-content",
+      "source": "MyProvence – Agenda Marseille",
+      "id": "evt-2985994930877005603"
+    },
+    {
+      "title": "Page suivante ›",
+      "date": "2026-12-24",
+      "place": "",
+      "category": "Sport",
+      "priority": "important",
+      "url": "https://www.myprovence.fr/agenda/evenements-manifestations/marseille?pg=2",
+      "source": "MyProvence – Agenda Marseille",
+      "id": "evt-8106533373803367799"
+    }
+  ],
   "errors": []
 }
