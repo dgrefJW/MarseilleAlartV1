@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:43:58.922535+00:00",
+  "updatedAt": "2026-12-25T16:57:39.649445+00:00",
   "source": "Ville de Marseille + Mairies de secteur + MyProvence",
   "events": [
     {
@@ -10,7 +10,7 @@
       "priority": "info",
       "url": "https://www.myprovence.fr/agenda/exposition/marseille/exposition-nous-sorciere-sauvage",
       "source": "MyProvence – Agenda Marseille",
-      "id": "evt-656681751510773670"
+      "id": "evt-643094984096307582"
     },
     {
       "title": "Comment filtrer l’agenda de Marseille pour préparer un week-end culturel ?",
@@ -20,7 +20,7 @@
       "priority": "important",
       "url": "https://www.myprovence.fr/agenda/evenements-manifestations/marseille#main-content",
       "source": "MyProvence – Agenda Marseille",
-      "id": "evt-6147384859141284144"
+      "id": "evt-2556941815844780240"
     },
     {
       "title": "Page suivante ›",
@@ -30,8 +30,10 @@
       "priority": "important",
       "url": "https://www.myprovence.fr/agenda/evenements-manifestations/marseille?pg=2",
       "source": "MyProvence – Agenda Marseille",
-      "id": "evt-4952576782581718022"
+      "id": "evt-4808927912063629993"
     }
   ],
-  "errors": []
+  "errors": [
+    "Mairie 15/16 – Agenda: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  ]
 }
