@@ -1,6 +1,8 @@
 {
-  "updatedAt": "2026-12-27T21:12:41.060702+00:00",
+  "updatedAt": "2026-12-28T01:26:36.979157+00:00",
   "source": "Ville de Marseille + Mairies de secteur + MyProvence",
   "events": [],
-  "errors": []
+  "errors": [
+    "MyProvence – Agenda Marseille: HTTPError: HTTP Error 500: Internal Server Error"
+  ]
 }
