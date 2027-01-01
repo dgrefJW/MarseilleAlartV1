@@ -1,8 +1,6 @@
 {
-  "updatedAt": "2027-01-01T09:58:49.094970+00:00",
+  "updatedAt": "2027-01-01T17:57:52.300667+00:00",
   "source": "Ville de Marseille + Mairies de secteur + MyProvence",
   "events": [],
-  "errors": [
-    "Mairie 15/16 – Agenda: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
-  ]
+  "errors": []
 }
